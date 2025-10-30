@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hotels>
+  <hotel id="H001">
+    <name>Grand Palace Hotel</name>
+    <location>Hyderabad, India</location>
+    <rating>4.5</rating>
+    <description>Luxury stay with city view, rooftop pool and fine dining.</description>
+    <rooms>
+      <room id="R101" type="Deluxe" price="6500" currency="INR" available="true"/>
+      <room id="R102" type="Suite" price="9500" currency="INR" available="true"/>
+    </rooms>
+    <owner id="O001"/>
+    <image>../assets/hotels/hotel_grand_palace.jpg</image>
+  </hotel>
+
+  <hotel id="H002">
+    <name>Blue Bay Beach Resort</name>
+    <location>Goa, India</location>
+    <rating>4.7</rating>
+    <description>Beachfront resort with private villas and spa services.</description>
+    <rooms>
+      <room id="R201" type="Family" price="7500" currency="INR" available="false"/>
+      <room id="R202" type="Deluxe" price="5500" currency="INR" available="true"/>
+    </rooms>
+    <owner id="O002"/>
+    <image>../assets/hotels/hotel_beach_resort.jpg</image>
+  </hotel>
+
+  <hotel id="H003">
+    <name>Modern Suites</name>
+    <location>Bangalore, India</location>
+    <rating>4.3</rating>
+    <description>Elegant suites designed for business and comfort.</description>
+    <rooms>
+      <room id="R301" type="Suite" price="8200" currency="INR" available="true"/>
+      <room id="R302" type="Deluxe" price="5900" currency="INR" available="true"/>
+    </rooms>
+    <owner id="O003"/>
+    <image>../assets/hotels/hotel_modern_suite.jpg</image>
+  </hotel>
+</hotels>

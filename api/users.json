@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@browsehotel.com",
+    "role": "admin",
+    "avatar": "assets/avatars/user_default.jpg"
+  },
+  {
+    "id": 2,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "role": "customer",
+    "avatar": "assets/avatars/user_default.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ava Smith",
+    "email": "ava@hotelowner.com",
+    "role": "owner",
+    "hotelId": 1,
+    "avatar": "assets/avatars/owner_default.jpg"
+  }
+]

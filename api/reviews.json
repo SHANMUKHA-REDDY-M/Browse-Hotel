@@ -1,0 +1,22 @@
+[
+  {
+    "id": 5001,
+    "hotelId": 1,
+    "userId": 2,
+    "userName": "John Doe",
+    "rating": 5,
+    "title": "Fantastic stay",
+    "comment": "Excellent service and comfortable rooms.",
+    "createdAt": "2025-10-26T08:30:00Z"
+  },
+  {
+    "id": 5002,
+    "hotelId": 2,
+    "userId": 2,
+    "userName": "John Doe",
+    "rating": 4,
+    "title": "Great location",
+    "comment": "Lovely beach view but a bit noisy at night.",
+    "createdAt": "2025-10-27T10:15:00Z"
+  }
+]

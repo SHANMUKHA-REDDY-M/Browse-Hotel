@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<siteconfig>
+  <settings>
+    <currency>INR</currency>
+    <taxPercentage>12</taxPercentage>
+    <serviceCharge>5</serviceCharge>
+    <paymentGateways>
+      <gateway name="PayU" enabled="true"/>
+      <gateway name="RazorPay" enabled="true"/>
+      <gateway name="Stripe" enabled="false"/>
+    </paymentGateways>
+    <supportEmail>support@browsehotel.com</supportEmail>
+  </settings>
+</siteconfig>

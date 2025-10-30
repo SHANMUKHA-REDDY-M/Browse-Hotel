@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Users</title>
+  <link rel="stylesheet" href="../../css/dashboard.css">
+  <script defer src="../../js/admin.js"></script>
+</head>
+<body>
+  <header class="admin-header">
+    <h1>User Management</h1>
+    <nav>
+      <a href="users.html" class="active">Users</a>
+      <a href="transactions.html">Transactions</a>
+      <a href="../admin-dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="table-container">
+      <h2>All Users</h2>
+      <table id="usersTable">
+        <thead>
+          <tr>
+            <th>User ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Fetched dynamically -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Browse Hotel | Admin Panel</p>
+  </footer>
+</body>
+</html>

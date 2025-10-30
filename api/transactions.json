@@ -1,0 +1,22 @@
+[
+  {
+    "id": "T202510280001",
+    "bookingId": 1001,
+    "userId": 2,
+    "amount": 14997,
+    "currency": "INR",
+    "method": "Online",
+    "status": "completed",
+    "timestamp": "2025-10-28T09:25:00Z"
+  },
+  {
+    "id": "T202510290001",
+    "bookingId": null,
+    "userId": 2,
+    "amount": 34995,
+    "currency": "INR",
+    "method": "UPI",
+    "status": "pending",
+    "timestamp": "2025-10-29T12:05:00Z"
+  }
+]

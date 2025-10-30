@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookings>
+  <booking id="B1001">
+    <hotel id="H001"/>
+    <room id="R101"/>
+    <customer id="C001"/>
+    <checkin>2025-11-10</checkin>
+    <checkout>2025-11-13</checkout>
+    <guests>2</guests>
+    <status>confirmed</status>
+    <payment>TXN001</payment>
+  </booking>
+
+  <booking id="B1002">
+    <hotel id="H002"/>
+    <room id="R202"/>
+    <customer id="C002"/>
+    <checkin>2025-12-05</checkin>
+    <checkout>2025-12-09</checkout>
+    <guests>3</guests>
+    <status>pending</status>
+    <payment>TXN002</payment>
+  </booking>
+</bookings>

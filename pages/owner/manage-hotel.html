@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Hotel | Browse Hotel</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/forms.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <script defer src="../../js/owner.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">
+      <img src="../../assets/logo.png" alt="Browse Hotel Logo">
+      <h1>Browse Hotel</h1>
+    </div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="manage-hotel.html" class="active">Manage Hotel</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="../login.html" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <h2>Manage Hotel & Rooms</h2>
+
+    <form id="hotelForm" class="hotel-form">
+      <div class="form-group">
+        <label for="hotelName">Hotel Name</label>
+        <input type="text" id="hotelName" placeholder="Enter hotel name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="hotelDesc">Description</label>
+        <textarea id="hotelDesc" placeholder="Describe your hotel" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="hotelLocation">Location</label>
+        <input type="text" id="hotelLocation" placeholder="City or Address" required>
+      </div>
+
+      <div class="form-group">
+        <label for="hotelPrice">Base Price per Night (₹)</label>
+        <input type="number" id="hotelPrice" min="100" required>
+      </div>
+
+      <div class="form-group">
+        <label for="hotelImages">Hotel Images</label>
+        <input type="file" id="hotelImages" multiple accept="image/*">
+      </div>
+
+      <button type="submit" class="primary">Save Hotel</button>
+    </form>
+
+    <h3>Rooms</h3>
+    <div id="roomList"></div>
+
+    <button id="addRoomBtn" class="secondary">+ Add Room</button>
+  </main>
+
+  <!-- Room Template -->
+  <template id="roomTemplate">
+    <div class="room-card">
+      <img src="../../assets/rooms/room_placeholder.png" alt="Room image" class="room-img">
+      <div class="room-info">
+        <input type="text" class="room-name" placeholder="Room name">
+        <input type="number" class="room-price" placeholder="Price per night">
+        <textarea class="room-desc" placeholder="Room description"></textarea>
+        <button class="delete-room-btn danger">Delete</button>
+      </div>
+    </div>
+  </template>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Browse Hotel | Managed by M Shanmukha Reddy</p>
+  </footer>
+</body>
+</html>

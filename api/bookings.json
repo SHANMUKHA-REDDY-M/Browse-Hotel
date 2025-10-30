@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1001,
+    "userId": 2,
+    "hotelId": 1,
+    "roomId": 101,
+    "roomType": "Deluxe Room",
+    "checkIn": "2025-11-05",
+    "checkOut": "2025-11-08",
+    "guests": 2,
+    "totalAmount": 14997,
+    "currency": "INR",
+    "status": "confirmed",
+    "createdAt": "2025-10-28T09:20:00Z",
+    "paymentId": "T202510280001"
+  },
+  {
+    "id": 1002,
+    "userId": 2,
+    "hotelId": 2,
+    "roomId": 201,
+    "roomType": "Family Room",
+    "checkIn": "2025-12-20",
+    "checkOut": "2025-12-25",
+    "guests": 4,
+    "totalAmount": 34995,
+    "currency": "INR",
+    "status": "pending",
+    "createdAt": "2025-10-29T12:00:00Z",
+    "paymentId": null
+  }
+]

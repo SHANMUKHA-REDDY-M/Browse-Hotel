@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Stay | Browse Hotel</title>
+  <link rel="stylesheet" href="../css/forms.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/booking.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="../assets/logo.png" alt="Browse Hotel Logo">
+      <h1>Browse Hotel</h1>
+    </div>
+    <nav>
+      <a href="hotels.html">Browse Hotels</a>
+      <a href="login.html"><img src="../assets/icons/user.svg" alt="User" class="icon"></a>
+    </nav>
+  </header>
+
+  <main class="container booking-page">
+    <h2>Complete Your Booking</h2>
+
+    <form id="bookingForm" class="booking-form">
+      <div class="form-group">
+        <label for="guestName">Guest Name</label>
+        <input type="text" id="guestName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="guestEmail">Email</label>
+        <input type="email" id="guestEmail" required>
+      </div>
+
+      <div class="form-group">
+        <label for="checkIn">Check-In Date</label>
+        <input type="date" id="checkIn" required>
+      </div>
+
+      <div class="form-group">
+        <label for="checkOut">Check-Out Date</label>
+        <input type="date" id="checkOut" required>
+      </div>
+
+      <div class="form-group">
+        <label for="roomType">Room Type</label>
+        <select id="roomType" required>
+          <option value="">Select Room</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" min="1" max="10" required>
+      </div>
+
+      <button type="submit" class="primary">Proceed to Payment</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Browse Hotel | Designed by M Shanmukha Reddy</p>
+  </footer>
+</body>
+</html>

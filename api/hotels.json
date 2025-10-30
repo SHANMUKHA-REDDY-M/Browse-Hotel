@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Grand Palace Hotel",
+    "slug": "grand-palace-hotel",
+    "location": "Hyderabad, India",
+    "rating": 4.6,
+    "reviewsCount": 312,
+    "price": 4999,
+    "currency": "INR",
+    "images": [
+      "assets/hotels/hotel_grand_palace.jpg",
+      "assets/rooms/room_deluxe.jpg",
+      "assets/rooms/room_suite.jpg"
+    ],
+    "amenities": ["Free WiFi","Pool","Spa","Restaurant","Airport Shuttle"],
+    "rooms": [
+      {"id": 101, "type": "Deluxe Room", "price": 4999, "occupancy": 2, "stock": 5, "image": "assets/rooms/room_deluxe.jpg"},
+      {"id": 102, "type": "Suite", "price": 8999, "occupancy": 3, "stock": 2, "image": "assets/rooms/room_suite.jpg"}
+    ],
+    "description": "A luxurious stay with modern amenities, located centrally with easy access to city sights."
+  },
+  {
+    "id": 2,
+    "name": "Beach Resort",
+    "slug": "beach-resort",
+    "location": "Goa, India",
+    "rating": 4.5,
+    "reviewsCount": 158,
+    "price": 6999,
+    "currency": "INR",
+    "images": ["assets/hotels/hotel_beach_resort.jpg","assets/rooms/room_family.jpg"],
+    "amenities": ["Beach Access","Breakfast Included","Free Parking","Kids Club"],
+    "rooms": [
+      {"id": 201, "type": "Family Room", "price": 6999, "occupancy": 4, "stock": 3, "image": "assets/rooms/room_family.jpg"},
+      {"id": 202, "type": "Sea View Suite", "price": 11999, "occupancy": 2, "stock": 1, "image": "assets/rooms/room_suite.jpg"}
+    ],
+    "description": "Relax by the sea with sunset views and premium facilities for families and couples."
+  }
+]

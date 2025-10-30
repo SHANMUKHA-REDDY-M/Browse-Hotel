@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transactions>
+  <transaction id="TXN001">
+    <booking>B1001</booking>
+    <amount>19500</amount>
+    <currency>INR</currency>
+    <method>Credit Card</method>
+    <status>successful</status>
+    <timestamp>2025-10-29T14:32:00</timestamp>
+  </transaction>
+
+  <transaction id="TXN002">
+    <booking>B1002</booking>
+    <amount>22000</amount>
+    <currency>INR</currency>
+    <method>UPI</method>
+    <status>processing</status>
+    <timestamp>2025-10-30T09:45:00</timestamp>
+  </transaction>
+</transactions>

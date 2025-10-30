@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Details | Browse Hotel</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/hotelDetails.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="../assets/logo.png" alt="Browse Hotel Logo">
+      <h1>Browse Hotel</h1>
+    </div>
+    <nav>
+      <a href="hotels.html">Back to Hotels</a>
+      <a href="booking.html" class="btn">Book Now</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="hotelDetail" class="hotel-detail">
+      <img id="hotelImage" src="../assets/placeholders/img_placeholder.png" alt="Hotel image">
+      <div class="info">
+        <h2 id="hotelName">Hotel Name</h2>
+        <p id="hotelDesc">Hotel description will load here...</p>
+        <p><strong>Location:</strong> <span id="hotelLocation"></span></p>
+        <p><strong>Price per night:</strong> ₹<span id="hotelPrice"></span></p>
+        <button id="bookNowBtn">Book Now</button>
+      </div>
+    </section>
+
+    <section id="roomGallery" class="room-gallery">
+      <h3>Available Rooms</h3>
+      <div id="roomsContainer"></div>
+    </section>
+
+    <section id="reviewsSection">
+      <h3>Guest Reviews</h3>
+      <div id="reviewsContainer"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Browse Hotel | Managed by M Shanmukha Reddy</p>
+  </footer>
+</body>
+</html>

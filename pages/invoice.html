@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice | Browse Hotel</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script defer src="../js/invoice.js"></script>
+</head>
+<body>
+  <main class="invoice-container">
+    <div id="invoiceBox" class="invoice-box">
+      <header>
+        <img src="../assets/logo.png" alt="Browse Hotel Logo" width="80">
+        <h2>Browse Hotel - Invoice</h2>
+      </header>
+
+      <section id="invoiceDetails">
+        <p><strong>Invoice ID:</strong> <span id="invoiceId"></span></p>
+        <p><strong>Date:</strong> <span id="invoiceDate"></span></p>
+        <p><strong>Customer:</strong> <span id="invoiceCustomer"></span></p>
+      </section>
+
+      <table class="invoice-table">
+        <thead>
+          <tr>
+            <th>Room</th>
+            <th>Check-In</th>
+            <th>Check-Out</th>
+            <th>Nights</th>
+            <th>Total (₹)</th>
+          </tr>
+        </thead>
+        <tbody id="invoiceItems"></tbody>
+      </table>
+
+      <section class="invoice-total">
+        <p><strong>Grand Total: ₹<span id="invoiceTotal"></span></strong></p>
+      </section>
+
+      <footer>
+        <button id="printInvoiceBtn" class="secondary">Print Invoice</button>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

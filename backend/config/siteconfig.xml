@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<siteconfig>
+    <site>
+        <name>Browse Hotel</name>
+        <description>Smart and seamless hotel booking platform</description>
+        <version>1.0.0</version>
+        <timezone>Asia/Kolkata</timezone>
+        <defaultCurrency>INR</defaultCurrency>
+    </site>
+
+    <payment>
+        <gateway>MockPay</gateway>
+        <supportedMethods>
+            <method>Credit Card</method>
+            <method>Debit Card</method>
+            <method>UPI</method>
+            <method>Net Banking</method>
+            <method>Wallet</method>
+        </supportedMethods>
+        <currencyConversion enabled="true">
+            <base>INR</base>
+            <USD>0.012</USD>
+            <EUR>0.011</EUR>
+        </currencyConversion>
+    </payment>
+
+    <tax>
+        <cgst>9</cgst>
+        <sgst>9</sgst>
+        <serviceCharge>5</serviceCharge>
+    </tax>
+
+    <ui>
+        <theme>light</theme>
+        <accentColor>#1e90ff</accentColor>
+        <dateFormat>DD-MM-YYYY</dateFormat>
+        <language>en</language>
+    </ui>
+
+    <email>
+        <from>noreply@browsehotel.com</from>
+        <support>support@browsehotel.com</support>
+        <templates>
+            <bookingConfirmed>booking_confirmed.html</bookingConfirmed>
+            <invoice>invoice_generated.html</invoice>
+            <passwordReset>password_reset.html</passwordReset>
+        </templates>
+    </email>
+
+    <security>
+        <jwtSecret>YOUR_SECRET_KEY_HERE</jwtSecret>
+        <tokenExpiry>2h</tokenExpiry>
+        <passwordPolicy>
+            <minLength>8</minLength>
+            <requireUppercase>true</requireUppercase>
+            <requireNumber>true</requireNumber>
+            <requireSpecialChar>true</requireSpecialChar>
+        </passwordPolicy>
+    </security>
+
+    <storage>
+        <uploadsPath>/uploads</uploadsPath>
+        <maxUploadSizeMB>10</maxUploadSizeMB>
+        <allowedFileTypes>
+            <type>jpg</type>
+            <type>png</type>
+            <type>pdf</type>
+        </allowedFileTypes>
+    </storage>
+</siteconfig>

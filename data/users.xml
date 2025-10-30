@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+  <!-- Admin -->
+  <user id="A001" role="admin">
+    <name>Admin Master</name>
+    <email>admin@browsehotel.com</email>
+    <password>admin123</password>
+    <status>active</status>
+  </user>
+
+  <!-- Owners -->
+  <user id="O001" role="owner">
+    <name>Ravi Kumar</name>
+    <email>ravi@grandpalace.com</email>
+    <password>owner001</password>
+    <hotel>H001</hotel>
+  </user>
+
+  <user id="O002" role="owner">
+    <name>Anjali Singh</name>
+    <email>anjali@bluebay.com</email>
+    <password>owner002</password>
+    <hotel>H002</hotel>
+  </user>
+
+  <!-- Customers -->
+  <user id="C001" role="customer">
+    <name>Rohit Sharma</name>
+    <email>rohit@example.com</email>
+    <password>cust001</password>
+    <phone>9876543210</phone>
+  </user>
+
+  <user id="C002" role="customer">
+    <name>Priya Das</name>
+    <email>priya@example.com</email>
+    <password>cust002</password>
+    <phone>9123456789</phone>
+  </user>
+</users>

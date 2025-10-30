@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "Admin",
+      "email": "admin@browsehotel.com",
+      "password": "hashed_admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "Ramesh Owner",
+      "email": "ramesh@hotelowner.com",
+      "password": "hashed_owner123",
+      "role": "owner"
+    },
+    {
+      "id": 3,
+      "username": "Shiva Kumar",
+      "email": "shiva@guest.com",
+      "password": "hashed_guest123",
+      "role": "customer"
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Grand Palace Hotel",
+      "location": "Hyderabad",
+      "description": "Luxury 5-star hotel with pool and spa.",
+      "price_per_night": 8000,
+      "owner_id": 2
+    },
+    {
+      "id": 2,
+      "name": "Beach Resort",
+      "location": "Goa",
+      "description": "Sea view resort with private beach access.",
+      "price_per_night": 6500,
+      "owner_id": 2
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "hotel_id": 1,
+      "type": "Deluxe",
+      "capacity": 2,
+      "price": 8500,
+      "available": 1
+    },
+    {
+      "id": 2,
+      "hotel_id": 2,
+      "type": "Suite",
+      "capacity": 4,
+      "price": 12000,
+      "available": 1
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "user_id": 3,
+      "hotel_id": 1,
+      "room_id": 1,
+      "check_in": "2025-11-15",
+      "check_out": "2025-11-17",
+      "status": "confirmed",
+      "total_amount": 17000
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "booking_id": 1,
+      "amount": 17000,
+      "payment_method": "Credit Card",
+      "status": "success",
+      "date": "2025-10-30"
+    }
+  ]
+}

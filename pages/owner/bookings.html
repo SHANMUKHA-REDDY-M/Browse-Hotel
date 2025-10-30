@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Bookings | Browse Hotel</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <script defer src="../../js/owner.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">
+      <img src="../../assets/logo.png" alt="Browse Hotel Logo">
+      <h1>Browse Hotel</h1>
+    </div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="manage-hotel.html">Manage Hotel</a>
+      <a href="bookings.html" class="active">Bookings</a>
+      <a href="../login.html" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <h2>Hotel Bookings</h2>
+    <div id="ownerBookingsContainer" class="booking-list"></div>
+  </main>
+
+  <!-- Booking Template -->
+  <template id="ownerBookingTemplate">
+    <div class="booking-card">
+      <img src="../../assets/rooms/room_placeholder.png" alt="Room image" class="room-img">
+      <div class="booking-info">
+        <h3 class="guest-name">Guest Name</h3>
+        <p><strong>Check-in:</strong> <span class="checkin"></span></p>
+        <p><strong>Check-out:</strong> <span class="checkout"></span></p>
+        <p><strong>Room:</strong> <span class="room"></span></p>
+        <p><strong>Status:</strong> <span class="status"></span></p>
+        <button class="update-status-btn">Update Status</button>
+      </div>
+    </div>
+  </template>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Browse Hotel | Managed by M Shanmukha Reddy</p>
+  </footer>
+</body>
+</html>

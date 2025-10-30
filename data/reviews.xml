@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reviews>
+  <review id="RV001">
+    <hotel id="H001"/>
+    <customer id="C001"/>
+    <rating>5</rating>
+    <comment>Excellent stay! Staff was friendly and rooms were clean.</comment>
+    <date>2025-10-10</date>
+  </review>
+
+  <review id="RV002">
+    <hotel id="H002"/>
+    <customer id="C002"/>
+    <rating>4</rating>
+    <comment>Beautiful resort but slow room service.</comment>
+    <date>2025-09-20</date>
+  </review>
+</reviews>
